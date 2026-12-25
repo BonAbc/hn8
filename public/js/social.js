@@ -248,7 +248,7 @@ let socialPostIsSubmitting = false;
 
 const SOCIAL_MAX_FILES = 14;
 
-const SOCIAL_MAX_FILE_SIZE = 100 * 1024 * 1024;
+const SOCIAL_MAX_FILE_SIZE = 120 * 1024 * 1024;
 
 const SOCIAL_MAX_CONTENT_LENGTH = 15000;
 
