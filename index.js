@@ -3267,7 +3267,7 @@ app.post(
       if (totalFileSize > MAX_TOTAL_SIZE) {
         return res.status(400).json({
           success: false,
-          error: "Total uploaded file size cannot exceed 100 MB.",
+          error: "Total uploaded file size cannot exceed 120 MB.",
         });
       }
 
