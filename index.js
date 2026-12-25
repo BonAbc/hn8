@@ -3250,7 +3250,7 @@ app.post(
       //
 
       const MAX_FILES = 14;
-      const MAX_TOTAL_SIZE = 120 * 1024 * 1024;
+      const MAX_TOTAL_SIZE = 100 * 1024 * 1024;
 
       if (files.length > MAX_FILES) {
         return res.status(400).json({
@@ -3267,7 +3267,7 @@ app.post(
       if (totalFileSize > MAX_TOTAL_SIZE) {
         return res.status(400).json({
           success: false,
-          error: "Total uploaded file size cannot exceed 120 MB.",
+          error: "Total uploaded file size cannot exceed 100 MB.",
         });
       }
 
